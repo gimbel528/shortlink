@@ -1,0 +1,10 @@
+name = "shortlink-worker"
+main = "src/index.js"
+compatibility_date = "2024-05-13"
+
+kv_namespaces = [
+  { binding = "SHORTLINK_KV", id = "69bbfc2f62374450ac22a9e3dddca136" }
+]
+
+[vars]
+ADMIN_PASSWORD = "link7795659"
