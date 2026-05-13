@@ -7,4 +7,5 @@ kv_namespaces = [
 ]
 
 [vars]
-ADMIN_PASSWORD = "1"
+# 密码请在 Cloudflare 控制台设置，不要在此处填写真实密码
+ADMIN_PASSWORD = "your-password-here"
